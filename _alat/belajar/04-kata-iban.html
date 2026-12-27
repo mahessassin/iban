@@ -1,0 +1,46 @@
+slug: kata-iban
+nama: Kata-kata Iban
+label: gawai
+nama_panjang: Kata-kata Iban: Selamat datai, Gawai Dayak, Rumah panjai
+judul: Membaca Aksara Iban: Selamat Datai, Gawai Dayak, Rumah Panjai, Kenyalang
+deskripsi: Pelajaran 4 belajar aksara Iban: membaca Selamat datai, Gawai Dayak, Pua kumbu, Rumah panjai, Kenyalang, dan Agi idup agi ngelaban dalam aksara Iban, dengan latihan interaktif. Gratis.
+ajarkan: Membaca kata dan ungkapan dalam aksara Iban
+ringkas: Semua yang sudah dipelajari dipakai untuk membaca ucapan dan kata budaya Iban.
+h1: Kata-kata Iban
+lead: Sekarang kamu sudah mengenal konsonan, vokal, dan simbol rima. Saatnya membaca ucapan dan kata-kata budaya Iban dalam aksaranya sendiri.
+=== isi
+  <section>
+    <h2>Ucapan dan budaya Iban</h2>
+    <table class="banding">
+      <thead><tr><th>Latin</th><th>Aksara</th><th>Artinya</th></tr></thead>
+      <tbody>
+        <tr><td><i>Selamat datai</i></td><td class="aks" data-aks="Selamat datai"></td><td></td></tr>
+        <tr><td><i>Gawai Dayak</i></td><td class="aks" data-aks="Gawai Dayak"></td><td></td></tr>
+        <tr><td><i>Pua kumbu</i></td><td class="aks" data-aks="Pua kumbu"></td><td></td></tr>
+        <tr><td><i>Rumah panjai</i></td><td class="aks" data-aks="Rumah panjai"></td><td></td></tr>
+        <tr><td><i>Kenyalang</i></td><td class="aks" data-aks="Kenyalang"></td><td></td></tr>
+        <tr><td><i>Agi idup agi ngelaban</i></td><td class="aks" data-aks="Agi idup agi ngelaban"></td><td></td></tr>
+      </tbody>
+    </table>
+    <div class="catatan"><p>Perhatikan <i>ngelaban</i>: pepetnya tidak ditulis, dan akhiran <i>-an</i> ditulis dengan satu simbol rima.</p></div>
+  </section>
+
+  <section id="latihan-baca">
+    <h2>Latihan</h2>
+    <div class="latihan" id="baca"><div class="latihan-kepala"><h3>1 · Baca tulisannya</h3><span class="skor" aria-live="polite"></span></div><div class="isi-latihan"></div></div>
+    <div class="latihan" id="arti"><div class="latihan-kepala"><h3>2 · Apa artinya?</h3><span class="skor" aria-live="polite"></span></div><div class="isi-latihan"></div></div>
+    <div class="latihan" id="tulis"><div class="latihan-kepala"><h3>3 · Pilih tulisannya</h3><span class="skor" aria-live="polite"></span></div><div class="isi-latihan"></div></div>
+  </section>
+
+  <section>
+    <div class="coba">
+      <p><b>Selesai!</b> Kamu sudah mengenal semua bagian aksara Iban. Sekarang tulis namamu sendiri, lalu jadikan gambar.</p>
+      <a class="tombol" href="../../#alat">Buka alat alih aksara →</a>
+    </div>
+  </section>
+=== skrip
+  const FRASA = [["Selamat datai", "selamat datang"], ["Gawai Dayak", "pesta syukur panen padi"], ["Pua kumbu", "kain tenun ikat Iban"], ["Rumah panjai", "rumah panjang"], ["Kenyalang", "burung enggang, lambang Sarawak"], ["Agi idup agi ngelaban", "selagi hidup, terus melawan"]];
+  const ubah = kit.ubahVokal(['a', 'i', 'u', 'e', 'o']);
+  kit.kata(document.getElementById('baca'), FRASA, { ubah });
+  kit.arti(document.getElementById('arti'), FRASA, { jumlah: 5 });
+  kit.kata(document.getElementById('tulis'), FRASA, { mode: 'tulis', ubah });

@@ -1,0 +1,58 @@
+slug: pepet-w-h
+nama: Pepet, w, dan h
+label: lenyau
+nama_panjang: Pepet yang tidak ditulis, w, h, dan huruf serapan dalam aksara Iban
+judul: Pepet, W, dan H dalam Aksara Iban: Aturan Menulis Bunyi Tanpa Simbol
+deskripsi: Pelajaran 3 belajar aksara Iban: pepet yang tidak ditulis, pepet di awal kata, w dengan simbol uw, h yang tidak ditulis, huruf serapan f, v, z, dan aturan mana yang buatan situs. Dengan latihan interaktif. Gratis.
+ajarkan: Aturan pepet, w, dan h dalam aksara Iban
+ringkas: Bunyi yang tidak punya simbol: pepet yang tidak ditulis, <i>w</i>, <i>h</i>, dan huruf serapan.
+h1: Pepet, w, dan h
+lead: Beberapa bunyi tidak punya simbol dalam aksara Iban. Yang paling sering adalah <b>pepet</b>, yang sama sekali tidak ditulis.
+=== isi
+  <section>
+    <h2>Pepet tidak ditulis</h2>
+    <p>Bunyi <i>e</i> pepet, seperti dalam <i>lenyau</i> atau <i>selamat</i>, <b>tidak ditulis</b>. Pembaca menambahkannya sendiri. Aturan ini ada dalam naskah contoh: <i>lenyau</i> ditulis la·nya·au.</p>
+    <div class="kata-baris">
+      <span class="kata" data-w="lenyau"><i>lenyau</i><small>hilang</small></span>
+      <span class="kata" data-w="selamat"><i>selamat</i></span>
+      <span class="kata" data-w="Kenyalang"><i>Kenyalang</i></span>
+      <span class="kata" data-w="semua"><i>semua</i></span>
+      <span class="kata" data-w="besai"><i>besai</i><small>besar</small></span>
+    </div>
+    <div class="catatan"><p><b>Pepet di awal kata.</b> Bila pepet ada di awal kata, situs ini menuliskannya dengan simbol <i>e</i> <span class="aks" lang="iba-Qaaa">&#xE1DE;</span> agar kata tidak kehilangan bunyi awalnya, misalnya <i>enda</i>. Ini aturan buatan situs.</p></div>
+  </section>
+
+  <section>
+    <h2>w, h, dan huruf serapan</h2>
+    <p>Bagan Urup Iban tidak punya simbol untuk <i>w</i>, <i>h</i>, dan beberapa huruf serapan. Situs ini menuliskannya begini:</p>
+    <table class="banding">
+      <thead><tr><th>Bunyi</th><th>Ditulis</th><th>Contoh</th></tr></thead>
+      <tbody>
+        <tr><td><i>w</i></td><td>simbol <i>uw</i> <span class="aks" lang="iba-Qaaa">&#xE1FA;</span></td><td><i>gawai</i> <span class="aks" data-aks="gawai"></span></td></tr>
+        <tr><td><i>h</i> di depan vokal</td><td>tidak ditulis</td><td><i>hari</i> <span class="aks" data-aks="hari"></span></td></tr>
+        <tr><td><i>f, v, z, q, x</i></td><td><i>p, b, j, k, ks</i></td><td><i>foto</i> <span class="aks" data-aks="foto"></span></td></tr>
+      </tbody>
+    </table>
+    <div class="catatan"><p><b>Aturan buatan situs.</b> Ketiga baris di atas, bersama aturan pepet di awal kata dan rima yang tidak ada, adalah pilihan situs ini karena belum ada tata tulis lengkap. Bila kamu tahu aturan yang benar, kirim masukan lewat tombol <b>Kirim masukan</b>.</p></div>
+  </section>
+
+  <section id="latihan-baca">
+    <h2>Latihan</h2>
+    <div class="latihan" id="pepet"><div class="latihan-kepala"><h3>1 · Simbol apa saja?</h3><span class="skor" aria-live="polite"></span></div><div class="isi-latihan"></div></div>
+    <div class="latihan" id="baca"><div class="latihan-kepala"><h3>2 · Baca katanya</h3><span class="skor" aria-live="polite"></span></div><div class="isi-latihan"></div></div>
+    <div class="latihan" id="tulis"><div class="latihan-kepala"><h3>3 · Pilih tulisannya</h3><span class="skor" aria-live="polite"></span></div><div class="isi-latihan"></div></div>
+  </section>
+
+  <section>
+    <div class="coba">
+      <p><b>Coba sendiri.</b> Tulis <i>Selamat datai</i> di alat dan perhatikan pepet yang tidak ditulis.</p>
+      <a class="tombol" href="../../?teks=Selamat%20datai#alat">Coba di alat →</a>
+    </div>
+  </section>
+=== skrip
+  const P = [['lenyau', 'la · nya · au'], ['selamat', 'sa · la · a · ma · at'], ['besai', 'ba · sa · ai'], ['semua', 'sa · ma · uw · a'], ['Kenyalang', 'ka · nya · a · la · ang'], ['pemacha', 'pa · ma · a · cha · a'], ['enda', 'e · na · da · a']];
+  kit.tanya(document.getElementById('pepet'), P.map(([w, u]) => [w, `<i>${u}</i>`, P.filter(x => x[0] !== w).map(x => `<i>${x[1]}</i>`), `${w} ditulis ${u}`]), { jumlah: 6, ket: 'Tulisan ini terdiri dari simbol…' });
+  const KATA = [["lenyau", "hilang"], "selamat", "Kenyalang", "semua", ["besai", "besar"], "enda", "gawai", "Sarawak", ["pemacha", "pembaca"]];
+  const ubah = kit.ubahPola(/[bcdgjklmnprsty]/, ['b', 'd', 'g', 'k', 'l', 'm', 'n', 'p', 'r', 's', 't'], kit.ubahVokal(['a', 'i', 'u', 'o']));
+  kit.kata(document.getElementById('baca'), KATA, { ubah });
+  kit.kata(document.getElementById('tulis'), KATA, { mode: 'tulis', ubah });

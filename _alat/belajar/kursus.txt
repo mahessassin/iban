@@ -1,0 +1,24 @@
+slug: iban
+nama: Iban
+sebut: aksara Iban
+lang: iba-Qaaa
+menu_anchor: kata-iban
+menu_nama: Kata Iban
+kredit: Aksara Iban ditampilkan dengan font <a href="NAIK/fonts/BatangAi-Regular.ttf">Batang Ai</a> (SIL Open Font License 1.1), mengikuti bagan resmi Urup Iban dari Dunging anak Gunggu dan Bromeley Philip.
+kicker: iban
+kicker_pelajaran: iban
+terima: Terima kasih
+uraian: tiap simbolnya
+h1: Belajar aksara <i>Iban</i>
+lead: Aksara Dunging dari Sarawak, Bumi Kenyalang. Dari mengenal <i>ba cha da</i> sampai membaca <i>Agi idup agi ngelaban</i>.
+judul: Belajar Aksara Iban (Dunging) dari Dasar: Konsonan, Vokal, Rima, dan Latihan Gratis
+deskripsi: Belajar membaca dan menulis aksara Iban (Dunging, Urup Iban) dari Sarawak: 16 simbol konsonan, simbol vokal, simbol rima seperti an, at, ai, aturan pepet, sampai membaca Gawai Dayak dan Agi idup agi ngelaban. {N} pelajaran gratis dengan contoh dan latihan interaktif.
+og_desk: Pelajaran gratis aksara Iban (Dunging) dari Sarawak dengan contoh dan latihan interaktif.
+kursus_desk: Pelajaran gratis membaca dan menulis aksara Iban (Dunging, Urup Iban) dari Sarawak: simbol konsonan, simbol vokal, simbol rima, aturan pepet dan w, sampai membaca kata-kata Iban, dengan latihan interaktif.
+=== isi
+    <p><b>Aksara Iban</b>, disebut juga <b>aksara Dunging</b> atau <i>Urup Iban</i>, adalah aksara untuk bahasa Iban di Sarawak, Malaysia. Aksara ini <b>bukan aksara kuno</b>: penciptanya, Dunging anak Gunggu, menyusunnya pada 1947 dan menyederhanakannya menjadi 59 simbol pada 1962.</p>
+    <p>Cara kerjanya berbeda dari aksara Nusantara yang berinduk Brahmi. Simbol konsonan dibaca <b>mati</b>, vokal ditulis dengan <b>simbolnya sendiri</b>, dan vokal yang ditutup konsonan ditulis dengan satu <b>simbol rima</b>.</p>
+    <div class="catatan">
+      <p><b>Tentang aturan.</b> Aturan dasarnya diambil dari naskah contoh <i>Pantun Iban Lenyau Surat</i> dan font LaserIban. Belum ada tata tulis lengkap yang bisa dirujuk, jadi beberapa aturan di sini adalah pilihan situs ini. Pelajaran 3 menandainya.</p>
+      <p><b>Tentang font.</b> Aksara Iban belum ada di Unicode. Simbolnya ditaruh di Area Penggunaan Pribadi dan hanya tampil dengan font Batang Ai.</p>
+    </div>
