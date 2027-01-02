@@ -462,8 +462,6 @@ rep('/* Paribasan */', '/* Kepala bagian kata Iban */')
 sisa = re.findall('[ꦀ-꧟]+', s)
 assert not sisa, ('masih ada aksara Jawa', sisa[:10])
 import motif
-rep('h3 small{margin-left:auto;font:400 13px var(--sans);color:var(--soft)}',
-    'h3 small{margin-left:auto;font:400 13px var(--sans);color:var(--soft)}\nh3 .aks{flex-shrink:0}\n@media (max-width:640px){h3:has(small){flex-wrap:wrap;row-gap:4px}h3 small{flex-basis:100%;margin-left:0}}')
 s = motif.pasang(s, 'iban', '#22140f')
 # Ejaan Iban tidak memakai é: tombol sisip é disembunyikan
 rep('.lead{', '.lead a{color:var(--aksen)}\n#tik-e,#tik-e-hp{display:none!important}\n.lead{')
